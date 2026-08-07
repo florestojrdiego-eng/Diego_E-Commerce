@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopLife Shopping Platform</title>
+
+    <link rel="stylesheet" href="side-menu.css">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+<body>
+
+<div class="background">
+    <div class="circle one"></div>
+    <div class="circle two"></div>
+</div>
+
+<!-- Sidebar -->
+<div class="sidebar" id="sidebar">
+
+    <div class="logo">
+        <i class="fa-solid fa-store"></i>
+        <span>ShopLife</span>
+    </div>
+
+    <button class="toggle-btn" onclick="toggleMenu()">
+        <i class="fa-solid fa-bars"></i>
+    </button>
+
+    <!-- MAIN NAVIGATION -->
+    <div class="menu-group">
+        <h4>Main Navigation</h4>
+
+        <a href="#" class="active">
+            <i class="fa-solid fa-house"></i>
+            <span>Home</span>
+        </a>
+
+        <a href="#">
+            <i class="fa-solid fa-box"></i>
+            <span>Products</span>
+        </a>
+
+        <a href="#">
+            <i class="fa-solid fa-layer-group"></i>
+            <span>Categories</span>
+        </a>
+    </div>
+
+    <!-- SHOPPING -->
+    <div class="menu-group">
+        <h4>Shopping</h4>
+
+        <a href="#">
+            <i class="fa-solid fa-cart-shopping"></i>
+            <span>Cart</span>
+        </a>
+
+        <a href="#">
+            <i class="fa-solid fa-bag-shopping"></i>
+            <span>My Orders</span>
+        </a>
+
+        <a href="#">
+            <i class="fa-solid fa-heart"></i>
+            <span>Wishlist</span>
+        </a>
+    </div>
+
+    <!-- ACCOUNT -->
+    <div class="menu-group">
+        <h4>Account</h4>
+
+        <a href="#">
+            <i class="fa-solid fa-user"></i>
+            <span>Profile</span>
+        </a>
+
+        <a href="#">
+            <i class="fa-solid fa-gear"></i>
+            <span>Settings</span>
+        </a>
+    </div>
+
+    <!-- SYSTEM -->
+    <div class="menu-group">
+        <h4>System</h4>
+
+        <a href="#">
+            <i class="fa-solid fa-right-from-bracket"></i>
+            <span>Logout</span>
+        </a>
+    </div>
+
+</div>
+
+<!-- Main Content -->
+<div class="content">
+
+    <h1>Welcome to ShopLife</h1>
+
+    <p>
+        Shop smarter with ShopLife! Browse thousands of products,
+        manage your shopping cart, track your orders,
+        save your favorite items, and customize your account settings.
+    </p>
+
+</div>
+
+<script src="side-menu.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,162 @@
+*{
+    margin:0;
+    padding:0;
+box-sizing:border-box;
+    font-family:Segoe UI,sans-serif;
+}
+
+body{
+    display:flex;
+    height:100vh;
+    overflow:hidden;
+    background:linear-gradient(135deg,#1d2671,#c33764);
+}
+
+/* Background */
+
+.background .circle{
+    position:absolute;
+    border-radius:50%;
+    filter:blur(20px);
+    animation:float 7s infinite alternate;
+}
+
+.one{
+    width:220px;
+    height:220px;
+    background:#00e5ff;
+    top:-60px;
+    left:-60px;
+}
+
+.two{
+    width:280px;
+    height:280px;
+    background:#ff4081;
+    right:-70px;
+    bottom:-70px;
+}
+
+@keyframes float{
+    to{
+        transform:translateY(40px);
+    }
+}
+
+/* Sidebar */
+
+.sidebar{
+    width:280px;
+    height:100vh;
+    background:rgba(255,255,255,.15);
+    backdrop-filter:blur(20px);
+    padding:20px;
+    overflow-y:auto;
+    box-shadow:0 15px 35px rgba(0,0,0,.3);
+    transition:.4s;
+}
+
+.sidebar.collapsed{
+    width:90px;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:10px;
+    color:white;
+    font-size:24px;
+    font-weight:bold;
+    margin-bottom:20px;
+}
+
+.logo i{
+    color:#00ffff;
+}
+
+.toggle-btn{
+    width:100%;
+    padding:12px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    background:#00bcd4;
+    color:white;
+    font-size:18px;
+    margin-bottom:20px;
+    transition:.3s;
+}
+
+.toggle-btn:hover{
+    background:#0097a7;
+}
+
+.menu-group{
+    margin-bottom:20px;
+}
+
+.menu-group h4{
+    color:#ffffff;
+    margin-bottom:10px;
+    font-size:13px;
+    text-transform:uppercase;
+    letter-spacing:1px;
+}
+
+.sidebar a{
+    display:flex;
+    align-items:center;
+    gap:15px;
+    padding:12px;
+    margin-bottom:8px;
+    color:white;
+    text-decoration:none;
+    border-radius:10px;
+    transition:.3s;
+}
+
+.sidebar a:hover{
+    background:rgba(255,255,255,.25);
+}
+
+.sidebar a.active{
+    background:#00bcd4;
+    border-left:5px solid white;
+    font-weight:bold;
+}
+
+.sidebar i{
+    width:25px;
+    text-align:center;
+    font-size:18px;
+}
+
+.sidebar.collapsed span,
+.sidebar.collapsed h4{
+    display:none;
+}
+
+/* Content */
+
+.content{
+    flex:1;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    color:white;
+    text-align:center;
+    padding:40px;
+}
+
+.content h1{
+    font-size:48px;
+    margin-bottom:20px;
+}
+
+.content p{
+    max-width:650px;
+    line-height:1.7;
+    font-size:20px;
+}
